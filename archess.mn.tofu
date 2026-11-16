@@ -53,25 +53,9 @@ locals {
         name    = "beszel.archess.mn"
         content = "tsuro.infra.archess.mn"
       }
-      mn_archess_minio_console = {
-        name    = "console.minio.archess.mn"
-        content = "temjin.infra.archess.mn"
-      }
       mn_archess_idm = {
         name    = "idm.archess.mn"
         content = "tsuro.infra.archess.mn"
-      }
-      mn_archess_infra_zenith_jenkins = {
-        name    = "jenkins.zenith.infra.archess.mn"
-        content = "tsuro.infra.archess.mn"
-      }
-      mn_archess_infra_atlas_pve = {
-        name    = "pve.atlas.infra.archess.mn"
-        content = "tsuro.infra.archess.mn"
-      }
-      mn_archess__domainkey_sig1 = {
-        name    = "sig1._domainkey.archess.mn"
-        content = "sig1.dkim.archess.mn.at.icloudmailadmin.com"
       }
       mn_archess_sso = {
         name    = "sso.archess.mn"
@@ -92,6 +76,11 @@ locals {
       mn_archess_uptime = {
         name    = "uptime.archess.mn"
         content = "tsuro.infra.archess.mn"
+      }
+
+      mn_archess__domainkey_sig1 = {
+        name    = "sig1._domainkey.archess.mn"
+        content = "sig1.dkim.archess.mn.at.icloudmailadmin.com"
       }
     }
 
