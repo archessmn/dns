@@ -11,6 +11,10 @@ locals {
         name    = "tsuro.infra.archess.mn"
         content = "185.213.25.136"
       }
+      mn_archess_infra_rialto = {
+        name    = "rialto.infra.archess.mn"
+        content = "207.180.244.193"
+      }
       mn_archess_infra_temjin_v4 = {
         name    = "v4.temjin.infra.archess.mn"
         content = "161.51.213.23"
@@ -18,6 +22,10 @@ locals {
       mn_archess_infra_tsuro_v4 = {
         name    = "v4.tsuro.infra.archess.mn"
         content = "185.213.25.136"
+      }
+      mn_archess_infra_rialto_v4 = {
+        name    = "v4.rialto.infra.archess.mn"
+        content = "207.180.244.193"
       }
     }
 
@@ -30,6 +38,10 @@ locals {
         name    = "tsuro.infra.archess.mn"
         content = "2a02:c206:2228:4949::1"
       }
+      mn_archess_infra_rialto = {
+        name    = "tsuro.infra.archess.mn"
+        content = "2a02:c207:2377:9562::1"
+      }
       mn_archess_infra_temjin_v6 = {
         name    = "v6.temjin.infra.archess.mn"
         content = "2a02:6b67:e845:700::10"
@@ -37,6 +49,10 @@ locals {
       mn_archess_infra_tsuro_v6 = {
         name    = "v6.tsuro.infra.archess.mn"
         content = "2a02:c206:2228:4949::1"
+      }
+      mn_archess_infra_rialto_v6 = {
+        name    = "v6.rialto.infra.archess.mn"
+        content = "2a02:c207:2377:9562::1"
       }
     }
 
