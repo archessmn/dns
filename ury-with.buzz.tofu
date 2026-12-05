@@ -7,6 +7,10 @@ locals {
         name    = "ury-with.buzz."
         content = "temjin.infra.archess.mn."
       }
+      buzz_ury-with_credit = {
+        name    = "credit.ury-with.buzz."
+        content = "temjin.infra.archess.mn."
+      }
     }
     cname = {
       buzz_ury-with = {
