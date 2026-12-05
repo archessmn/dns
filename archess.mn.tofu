@@ -85,6 +85,10 @@ locals {
         name    = "*.temjin.infra.archess.mn"
         content = "temjin.infra.archess.mn"
       }
+      mn_archess_infra_temjin_static_wildcard = {
+        name    = "*.static.temjin.infra.archess.mn"
+        content = "temjin.infra.archess.mn"
+      }
       mn_archess_infra_tsuro_infra_wildcard = {
         name    = "*.tsuro.infra.archess.mn"
         content = "tsuro.infra.archess.mn"
